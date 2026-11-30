@@ -1,5 +1,4 @@
 --- LAB DISCUSSION ---
---- LAB DISCUSSION ---
 
 LabAct0: I started by downloading the Android Studio App. Once I clicked the
 Download button, it took a very long time-about 5-10 minutes- before I even 
