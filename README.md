@@ -34,3 +34,11 @@ like the station status banner. As for intents, an explicit intent goes
 to a specific screen we name—like opening StationDetailActivity when 
 tapping Inspect—while an implicit intent asks the phone to pick an app for 
 an action, such as sharing the status report or dialing support.
+
+LabAct3: The Activity is like the main frame of the screen, while the Fragment 
+handles the workstation list and filter buttons inside it. If a fragment is placed 
+in both XML and code, two copies overlap and can cause weird clicks or old info to 
+stay on screen. Calling applyCurrentFilter() when going back from StationDetailActivity 
+refreshes the list right away while keeping the filter selected, so what shows on screen
+stays accurate.
+ 
